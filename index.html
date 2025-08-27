@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionario JS</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Testando seus conhecimentos em Git!</h1>
+    <section class="container">
+        <section>
+            <script>
+                let contador = 0;
+                let resultado = "";
+
+                let ano = parseFloat(prompt('Em que ano o GIT foi criado?: \n 1)2005 \n 2) 1990 \n 3) 2014'));
+                if (ano == 1) {
+                    contador++;
+                    resultado += "Questão 1 correta!  <br>";
+                } else {
+                    resultado += "Questão 1 incorreta!  <br>";
+                }
+
+
+
+                let criador = (prompt('Quem foi o criador do GIT? \n 1) Linus  Torvalds \n 2) Steve Jobs \n 3) Bill Gates \n 4) Benjamin Brooklin'));
+                if (criador == 1) {
+                    contador++;
+                    resultado += "Questão 2 correta!  <br>";
+                } else {
+                    resultado += "Questão 2 incorreta!  <br>";
+                }
+
+                let commit = (prompt('Em que dia e mes foi criado o primeiro commit do GIT? \n 1) 4/7 \n 2) 9/12 \n 3) 3/9 \n 4) 7/4'));
+                if (commit == 4) {
+                    contador++;
+                    resultado += "Questão 3 correta!  <br>";
+                } else {
+                    resultado += "Questão 3 incorreta!  <br>";
+                }
+
+
+                let comando = Number(prompt('Qual comando utilizamos para atualizar o repositório local? \n 1) git pull \n 2) git push \n 3) git commit'));
+                if (comando == 1) {
+                    contador++;
+                    resultado += "Questão 4 correta!  <br> ";
+                } else {
+                    resultado += "Questão 4 incorreta!  <br>";
+                }
+
+                let comando2 = Number(prompt('Oque o comando "git init" significa? \n 1)Inicializa um novo repositório \n 2. Copia e edita \n 3. envia informações'));
+                if (comando2 == 1) {
+                    contador++;
+                    resultado += "Questão 5 correta!  <br>";
+                } else {
+                    resultado += "Questão 5 incorreta!  <br>";
+                }
+
+
+                let função = Number(prompt('Oque o sistema CVS permitia que os desenvolvedores fizessem? \n 1) Criar um repositório de código \n 2)Trabalhar em multiplos fluxos de desenvolvimento simultaneamente \n 3)Armazenar somente versões de arquivos binários? \n 4)Subir  código diretamente para o GitHub '));
+                if (função == 2) {
+                    contador++;
+                    resultado += "Questão 6 correta!  <br>";
+                } else {
+                    resultado += "Questão 6 incorreta!  <br>";
+                }
+
+                let p7 = Number(prompt("Qual sistema de versionamento foi uilizado anteriormente para o desenvolvimento do kernel do linux antes do git? \n 1)SVN \n 2)CVS \n 3) BitKeeper \n 4) Mercurial"));
+                if (p7 == 3) {
+                    contador++;
+                    resultado += "Questão 7 correta!  <br>";
+                } else {
+                    resultado += "Questão 7 incorreta!  <br>";
+                }
+
+                let p8 = Number(prompt("Qual uma das grandes desvantagens do Git? \n 1) Curva de aprendizado \n 2) Trabalho Offline \n 3) Facilidade em interpretar todos os arquivos"));
+                if (p8 == 1) {
+                    contador++;
+                    resultado += "Questão 8 correta!  <br>";
+                } else {
+                    resultado += "Questão 8 incorreta!  <br>";
+                }
+
+                let p9 = Number(prompt("E as vantagens? \n 1)Resolução de Conflitos Avançada \n 2) Potencial grande para erros \n 3) Facilidade de aprendizagem"));
+                if (p9 == 1) {
+                    contador++;
+                    resultado += "Questão 9 correta!  <br>";
+                } else {
+                    resultado += "Questão 9 incorreta!  <br> ";
+                }
+
+                let p10 = Number(prompt('Cientistas de dados versionam scripts? \n 1)Sim \n 2)Não'));
+                if (p10 == 1) {
+                    contador++;
+                    resultado += "Questão 10 correta!  <br>";
+                } else {
+                    resultado += "Questão 10 incorreta! <br>";
+                }
+
+
+
+                document.write('<h2>Total de Acertos: ' + contador + '</h2>');
+
+                document.write('<h2>Questões corretas e incorretas: <br> ' + resultado + '</h2>');
+
+            </script>
+        </section>
+    </section>
+</body>
+
+</html>
